@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ethics Summative Exam</title>
+
+<link rel="stylesheet" href="style.css?v=3.0">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- ================= STUDENT INFO ================= -->
+    <div id="infoPage" class="page">
+        <h1>Summative Exam</h1>
+
+        <input type="text" id="studentName" placeholder="Student Name">
+        <input type="text" id="studentCourse" placeholder="Section / Course">
+
+        <button onclick="goToPassword()">Continue</button>
+    </div>
+
+
+    <!-- ================= PASSWORD ================= -->
+    <div id="passwordPage" class="page hidden">
+        <h2>Enter Exam Password</h2>
+
+        <input type="password" id="examPassword" placeholder="Exam Password">
+
+        <button onclick="startExam()">Start Exam</button>
+    </div>
+
+
+    <!-- ================= QUIZ ================= -->
+    <div id="quizPage" class="page hidden">
+    <div id="timer" class="timer"></div>
+
+        <!-- Progress bar -->
+        <div id="progressContainer">
+            <div id="progressBar"></div>
+        </div>
+
+        <!-- Question Navigation with Arrows -->
+        <div class="navWrapper">
+            <button class="arrowBtn" onclick="scrollNav(-1)">❮</button>
+
+            <div id="questionNav"></div>
+
+            <button class="arrowBtn" onclick="scrollNav(1)">❯</button>
+        </div>
+
+        <!-- Question -->
+        <h2 id="questionTitle"></h2>
+
+        <!-- Choices -->
+        <div id="choices"></div>
+
+        <!-- Navigation Buttons -->
+        <div class="navButtons">
+            <button onclick="prevQuestion()">Previous</button>
+            <button onclick="nextQuestion()">Next</button>
+        </div>
+
+    </div>
+
+
+    <!-- ================= RESULT ================= -->
+    <div id="resultPage" class="page hidden">
+
+        <h2>Exam Finished</h2>
+
+        <div id="basicResult" class="resultInfo"></div>
+
+        <button onclick="askPassword()">Show Result Summary</button>
+
+        <div id="summary" class="hidden"></div>
+
+    </div>
+
+</div>
+
+<script src="script.js?v=3.0"></script>
+
+</body>
+</html>
